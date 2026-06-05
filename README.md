@@ -4,6 +4,28 @@ Monorepo containing four front-end applications for an AI-assisted hospital mana
 
 Each app is a standalone React 19 + TypeScript + Vite project. They are developed in their own GitHub repositories and included here as git submodules at the repository root so the full source can be browsed in one place.
 
+## Cloning
+
+This repo uses git submodules. A plain `git clone` will leave the four app folders empty.
+
+Clone with submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/HasanboyZafarov/hospital-ai.git
+```
+
+Already cloned without `--recurse-submodules`? Initialize them:
+
+```bash
+git submodule update --init --recursive
+```
+
+Pull latest submodule commits later:
+
+```bash
+git submodule update --remote --merge
+```
+
 ## Applications
 
 | App | Folder | Dev Port | Repository |
@@ -44,25 +66,7 @@ Key deps: `babel-plugin-react-compiler`, `@tanstack/react-query`, `zustand`, `ax
 
 ## Getting Started
 
-Requirements: Node.js 20+ and npm.
-
-Clone with submodules:
-
-```bash
-git clone --recurse-submodules https://github.com/HasanboyZafarov/hospital-ai.git
-```
-
-Already cloned without `--recurse-submodules`? Initialize them:
-
-```bash
-git submodule update --init --recursive
-```
-
-Pull latest submodule commits later:
-
-```bash
-git submodule update --remote --merge
-```
+Requirements: Node.js 20+ and npm. See [Cloning](#cloning) above to fetch submodule sources.
 
 Run any app standalone:
 
