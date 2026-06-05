@@ -4,6 +4,15 @@ Monorepo containing four front-end applications for an AI-assisted hospital mana
 
 Each app is a standalone React 19 + TypeScript + Vite project. They are developed in their own GitHub repositories and included here as git submodules at the repository root so the full source can be browsed in one place.
 
+## Live Demos
+
+| App | URL | Credentials |
+| --- | --- | --- |
+| Patients | https://patients.hospital-ai.uz/login | Code: `1234` |
+| Doctors | https://doctors.hospital-ai.uz/login | `demo@hospital.ai` / `demo123` |
+| Hospital Dashboard (Clinic) | https://clinic.hospital-ai.uz/login | Press **Login** (no credentials required) |
+| Superadmin | https://superadmin.hospital-ai.uz/login | `super@hospital.ai` / `super123` |
+
 ## Cloning
 
 This repo uses git submodules. A plain `git clone` will leave the four app folders empty.
