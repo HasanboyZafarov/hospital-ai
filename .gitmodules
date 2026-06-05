@@ -1,0 +1,16 @@
+[submodule "hospital-ai-doctors"]
+	path = hospital-ai-doctors
+	url = https://github.com/HasanboyZafarov/hospital-ai-doctors.git
+	branch = main
+[submodule "hospital-ai-patients"]
+	path = hospital-ai-patients
+	url = https://github.com/HasanboyZafarov/hospital-ai-patients.git
+	branch = main
+[submodule "hospital-ai-superadmin"]
+	path = hospital-ai-superadmin
+	url = https://github.com/HasanboyZafarov/hospital-ai-superadmin.git
+	branch = main
+[submodule "hospital-dashboard"]
+	path = hospital-dashboard
+	url = https://github.com/dovudbek7/hospital-dashboard.git
+	branch = main

@@ -46,6 +46,24 @@ Key deps: `babel-plugin-react-compiler`, `@tanstack/react-query`, `zustand`, `ax
 
 Requirements: Node.js 20+ and npm.
 
+Clone with submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/HasanboyZafarov/hospital-ai.git
+```
+
+Already cloned without `--recurse-submodules`? Initialize them:
+
+```bash
+git submodule update --init --recursive
+```
+
+Pull latest submodule commits later:
+
+```bash
+git submodule update --remote --merge
+```
+
 Run any app standalone:
 
 ```bash
